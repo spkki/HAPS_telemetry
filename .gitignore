@@ -1,0 +1,36 @@
+/.bash_history
+/.bash_logout
+/.bashrc
+/.cache
+/.codex
+/.config
+/.copilot
+/.dotnet
+/.local
+/.profile
+/.python_history
+/.ros
+/.ssh
+/.sudo_as_admin_successful
+/.vscode-server
+/.wget-hsts
+/gps-env/
+/build/
+gps.py
+
+# ROS 2 / colcon outputs
+/hap_ws/build/
+/hap_ws/install/
+/hap_ws/log/
+/install/
+/log/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Telemetry output, if generated rather than source data
+/telemetry.jsonl
+/hap_ws/telemetry.jsonl
