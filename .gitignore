@@ -34,3 +34,6 @@ __pycache__/
 # Telemetry output, if generated rather than source data
 /telemetry.jsonl
 /hap_ws/telemetry.jsonl
+
+# Local boot state for the telemetry service
+/hap_ws/recordings/.current-boot*

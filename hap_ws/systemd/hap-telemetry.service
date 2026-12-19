@@ -1,0 +1,16 @@
+[Unit]
+Description=HAPS ROS 2 Jazzy sensor drivers and telemetry logger
+
+[Service]
+Type=exec
+WorkingDirectory=%h/hap_ws
+ExecStart=/bin/bash %h/hap_ws/systemd/start-telemetry.sh
+Restart=always
+RestartSec=10
+KillMode=mixed
+KillSignal=SIGINT
+TimeoutStopSec=30
+UMask=0077
+
+[Install]
+WantedBy=default.target
